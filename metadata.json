@@ -1,0 +1,5 @@
+{
+  "name": "What if",
+  "description": "A digital dead man's switch that sends letters to loved ones if you fail to check in, ensuring your words are always delivered.",
+  "requestFramePermissions": []
+}
